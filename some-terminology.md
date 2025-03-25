@@ -1,56 +1,75 @@
-
-some terms for computational life science ; 
+## some terms for computational life science ; 
 
 Molecular Docking
 
+
 Prediction of the target-ligand binding mode and approximate binding energy using professional docking software
+
+![Docking_representation_2](https://github.com/user-attachments/assets/190cc3a2-ec67-4608-91aa-845a4e65efdf)
+
+consensus  = ensemble ( averaged estimation)
+
+
+![ijms-20-04331-g001](https://github.com/user-attachments/assets/a9acf6c6-a4b6-489f-810d-5a6fd96c0915)
+
+Prediction of the target-ligand binding mode and approximate binding energy using professional docking software
+
+consensus  = ensemble ( averaged estimation)
+
+[source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6769923/)
 
 
 Target Modeling:
-Homology modeling and Ab initio  modeling for building a model for a target whose structure is unknown.
+ Homology modeling and Ab initio  modeling for building a model for a target whose structure is unknown.
 
-consensus  = ensemble ( averaged estimation) (edited)
+ ![image3](https://github.com/user-attachments/assets/2034ff32-3f02-43ab-94bf-252c3fa0e453)
+[source](https://www.intechopen.com/chapters/40599)
+
+
 
 scaffold hopping  =discover structurally novel compounds starting from known active compounds
 
 Molecular Dynamics (MD) Simulation
 Mainstream MD simulation software and software codes are utilized to gather information about the dynamic properties of targets and docked complexes
 
-Structure-based Virtual Screening (SBVS)
+Virtual Screening 
+
+Virtual screening (VS) is a modern methodology that has been used in the identification of new bioactive substances. It is an in silico method that aims to identify small molecules contained in large databases of compounds with high potential for interaction with target proteins for subsequent biochemical analyses.
+
+ ![image1](https://github.com/user-attachments/assets/b582b5ac-cb71-4ff6-b2da-1fad4ce8582c)
 
 
-Hit series are screened out from the compound library based on molecular docking and affinity scoring. The screening process can be restricted by MD simulations and pharmacophore modeling.
+ Hit series are screened out from the compound library based on molecular docking and affinity scoring. The screening process can be restricted by MD simulations and pharmacophore modeling.
 
 
 Pharmacophore Modeling
 
 
-Pharmacophore modeling based on ligands or receptors describes the molecular features necessary for interaction between targets and ligands
+ Pharmacophore modeling based on ligands or receptors describes the molecular features necessary for interaction between targets and ligands
 
 Quantitative Structure-Activity Relationship (QSAR) Modeling
 
-CoMFA, CoMSIA, and other widely used multi-dimensional QSAR strategies to establish quantitative relationships between chemical structure and biological activity of compounds.
+ CoMFA, CoMSIA, and other widely used multi-dimensional QSAR strategies to establish quantitative relationships between chemical structure and biological activity of compounds.
 
 
-shape  similarity   encoded in  :FingerPrint2D -extended-connectivity fingerprints (ECFPs), 
+ shape  similarity   
 
 sometimes with the addition of pharmacophores ElectroShapes-SHAFTS  ChemMapper, incorporates pharmacophore matching when calculating the volume similarity.
 
 The similarity of the descriptors in both 2D and 3D methods can be measured by the Tanimoto coefficient
-
-
 The Tanimoto coefficient represents the ratio of the union to the intersection of the shapes of two molecules 
 
 
 Block distance (CBD, also called the Manhattan or Hamming distance), which represents the difference between the sum of two molecular shapes and twice the overlap of two molecular shapes, can also be used to calculate the molecular similarity
-Shape screening can be divided into two subclasses: indirect target prediction and direct target prediction.
-probabilities of interaction between the query structure and the annotated targets of the hit compounds
+ Shape screening can be divided into two subclasses: indirect target prediction and direct target prediction.
+ probabilities of interaction between the query structure and the annotated targets of the hit compounds
 
  Pharmacophore Screening
-Pharmacophore Screening search for similar effect 
-state-of-the-art technology used to identify and extract the possible interactions between a ligand–receptor complex
-which can be defined as ligand-based, structure-based and complex-based pharmacophore modeling
-traditional ligand-based virtual screening; an example is the quantitative structure–activity relationship (QSAR 
+
+ Pharmacophore Screening search for similar effect 
+ state-of-the-art technology used to identify and extract the possible interactions between a ligand–receptor complex
+ which can be defined as ligand-based, structure-based and complex-based pharmacophore modeling
+ traditional ligand-based virtual screening; an example is the quantitative structure–activity relationship (QSAR 
 
 Reverse docking
 
@@ -64,12 +83,23 @@ In most cases, the active site of a protein is already known and can be determin
 
 Active site recognition is very useful in attempts to dock a query molecule into cavities other than the binding pockets of known ligands, 
 
-
-
 Decoys are molecules that are presumed to be inactive against a target (i.e. will not likely bind to the target) and are used to validate the performance of molecular docking or a virtual screening workflow
 
 Activity cliffs are molecules with small differences in structure but large differences in potency
 
 chaperones are proteins that assist the conformational folding or unfolding of large proteins or macromolecular protein complexes
+
+
+***
+
+### Target Fishing aka reverse screening ; 
+
+target fishing is also known as reverse screening. This computational method is used to identify potential protein targets of small molecules, such as drugs or natural compounds
+
+![molecules-26-05124-g001](https://github.com/user-attachments/assets/a0b1ed56-bd9d-42c4-b9e5-9f35a5fca322)
+
+[Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8433825/)
+
+
 
 
