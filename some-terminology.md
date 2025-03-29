@@ -2,6 +2,7 @@
 
 Molecular Docking
 
+Molecular docking is a computational procedure that attempts to predict the binding orientation between two molecules: a receptor and a ligand 
 
 Prediction of the target-ligand binding mode and approximate binding energy using professional docking software
 
@@ -69,7 +70,20 @@ Block distance (CBD, also called the Manhattan or Hamming distance), which repre
  Pharmacophore Screening search for similar effect 
  state-of-the-art technology used to identify and extract the possible interactions between a ligand–receptor complex
  which can be defined as ligand-based, structure-based and complex-based pharmacophore modeling
- traditional ligand-based virtual screening; an example is the quantitative structure–activity relationship (QSAR 
+ traditional ligand-based virtual screening; an example is the quantitative structure–activity relationship (QSAR )
+
+Virtual Compounds and chemical space ;
+
+To have a more thorough coverage of the chemical space, predicting chemical reaction products is a common way to enrich the search space. A traditional cheminformatics procedure to calculate theoretical reaction products has been using the SMIRKS reaction language [[27](https://link.springer.com/protocol/10.1007/978-1-0716-3449-3_6#ref-CR27), [28](https://link.springer.com/protocol/10.1007/978-1-0716-3449-3_6#ref-CR28)].
+
+ ADMET ;
+In the context of ADMET properties, quantum computing can be
+applied to various aspects of absorption, distribution, metabolism,
+excretion, and toxicity
+
+System biology ; 
+a branch of bioinformatic that study molecular biology in systematic way, modeling system to discover and debriefing(extracting ) knowledge graphs comparative  emergent properties and model  parameter optimization, P system and modeling of biological networks , tools include OpenCOR, OpenCOBRA, Virtual Cell and Systems Biology Markup Language 
+
 
 Reverse docking
 
