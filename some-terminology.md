@@ -13,13 +13,21 @@ consensus  = ensemble ( averaged estimation)
 
 ![ijms-20-04331-g001](https://github.com/user-attachments/assets/a9acf6c6-a4b6-489f-810d-5a6fd96c0915)
 
-**Molecular Docking **is primarily concerned with predicting the preferred orientation (pose) of a small molecule (ligand) when bound to a protein (receptor). The process involves generating multiple possible ligand conformations within the binding site (sampling), then evaluating each pose using a scoring function to estimate which is most likely to represent the true binding mode
+**Molecular Docking**
+ is primarily concerned with predicting the preferred orientation (pose) of a small molecule (ligand) when bound to a protein (receptor). The process involves generating multiple possible ligand conformations within the binding site (sampling), then evaluating each pose using a scoring function to estimate which is most likely to represent the true binding mode
+
+![redock_animate_optim2](https://github.com/user-attachments/assets/35b9a8b7-abd1-4585-9fb5-e453002b7da0)
 
 **Molecular Dynamics (MD) Simulation**
 Mainstream MD simulation software and software codes are utilized to gather information about the dynamic properties of targets and docked complexes
 
+![Molecular_dynamics_of_a_glucose-tolerant_ß-Glucosidase](https://github.com/user-attachments/assets/812671a9-e43a-41b7-91ac-712f8576b8e6)
+
+so molecular docking is employed at all the stages of drug development , and dynamic/quantum analysis is mostly at refinement or post analysis stage due to its computational steps requirement 
 [source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6769923/)
 
+
+***
 
 **Target Modeling:**
  Homology modeling and Ab initio  modeling for building a model for a target whose structure is unknown.
@@ -151,6 +159,11 @@ e.g virtual flow and deepdock whereby docking  based inverse virtual screening i
 
 
 
+Diffdock . 
 
+![DIFFDOCK3](https://github.com/user-attachments/assets/41897f0f-e9b0-45b5-96d6-1ca558129bf1)
 
+NeuralPLexer  
+
+Dynamic bind; 
 
